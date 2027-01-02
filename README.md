@@ -1,49 +1,40 @@
-### esmesutanto62 here. I write code and take notes. 👋
+### Esme Sutanto, building things for the web. 👋
 
-Turning complex requirements into simple, maintainable systems — still learning in public.
-Based in Ko Samui.
+Turning complex requirements into simple, maintainable systems — still learning in public. Based in Ko Samui, Thailand.
 
 <table>
   <tr>
     <td width="55%" valign="top">
       <ul>
-        <li>📝 Open-source notes: small tools, clean READMEs and readable diffs</li>
-        <li>💬 Ask me about Terraform</li>
-        <li>🎯 keep dependencies lean and builds fast</li>
-        <li>📚 Currently reading: Release It!</li>
-        <li>📍 Based in Ko Samui</li>
+        <li>📝 I keep notes about CLI utilities and the occasional parser</li>
+        <li>💬 Ask me about MATLAB</li>
+        <li>👯 Open to collaborating on open-source projects</li>
+        <li>🚀 Interested in local-first apps and offline sync</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/HCL-f472b6?style=for-the-badge" alt="HCL" />
-        <img src="https://img.shields.io/badge/Terragrunt-e5e7eb?style=for-the-badge" alt="Terragrunt" />
-        <img src="https://img.shields.io/badge/Pulumi-10b981?style=for-the-badge" alt="Pulumi" />
-        <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
-        <img src="https://img.shields.io/badge/OpenTofu-0ea5e9?style=for-the-badge" alt="OpenTofu" />
+        <img src="https://img.shields.io/badge/MATLAB-57d77a?style=for-the-badge&logoColor=white" alt="MATLAB" />
+        <img src="https://img.shields.io/badge/App%20Designer-57d77a?style=for-the-badge&logoColor=white" alt="App Designer" />
+        <img src="https://img.shields.io/badge/Simulink-57d77a?style=for-the-badge&logoColor=white" alt="Simulink" />
       </p>
     </td>
     <td width="45%" valign="top">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=esmesutanto62&theme=tokyonight" alt="Profile details" />
-      <img src="https://github-readme-stats.vercel.app/api?username=esmesutanto62&show_icons=true&theme=nord&hide_border=true" alt="GitHub stats" />
+      <img width="100%" src="https://raw.githubusercontent.com/esmesutanto62/esmesutanto62/main/assets/stats.svg" alt="GitHub stats" />
+      <img width="100%" src="https://raw.githubusercontent.com/esmesutanto62/esmesutanto62/main/assets/langs.svg" alt="Top languages" />
     </td>
   </tr>
 </table>
 
 **Currently**
-- ⚙️ making CI faster by a minute
-- 🔍 chasing a flaky test
-- 🍵 tea, then try again
 
-### Featured repositories
+- 🍜 hunting for the best noodles nearby
+- 🍵 refilling the glass
+- 🚀 shipping a small feature every week
 
-<a href="https://github.com/esmesutanto62/esmesutanto62">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=esmesutanto62&repo=esmesutanto62&theme=nord&hide_border=true" alt="esmesutanto62/esmesutanto62" />
-</a>
+---
 
 <p align="left">
-  <img src="https://img.shields.io/github/followers/esmesutanto62?label=Followers&style=for-the-badge&color=a855f7" alt="followers" />
-  <img src="https://img.shields.io/github/stars/esmesutanto62/esmesutanto62?label=Stars&style=for-the-badge&color=a855f7" alt="stars" />
-  <a href="https://github.com/esmesutanto62"><img src="https://img.shields.io/badge/GitHub-esmesutanto62-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <img src="https://img.shields.io/badge/Profile-esmesutanto62-a855f7?style=for-the-badge&logo=github&logoColor=white" alt="profile" />
+  <img src="https://img.shields.io/github/followers/esmesutanto62?label=Followers&style=social" alt="Followers" />
+  <a href="https://github.com/esmesutanto62"><img src="https://img.shields.io/badge/GitHub-@esmesutanto62-57d77a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Drop a note if you are working on something similar.</sub>
+<sub>Thanks for dropping by — drop a star if a repo helped you out.</sub>
